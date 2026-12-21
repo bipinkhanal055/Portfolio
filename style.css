@@ -3404,13 +3404,6 @@
 
     @media (max-width:767px) {
 
-      /* cursor ring/dot never on small screens */
-      .cx-d,
-      .cx-r,
-      .cx-g {
-        display: none !important
-      }
-
       /* hero */
       .hx-l {
         padding-top: 63vh
