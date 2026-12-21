@@ -1111,9 +1111,7 @@
       width: 31.5vw;
       height: 77vh;
       border-radius: 22px;
-      overflow: hidden;
-      object-fit: cover;
-
+      overflow: hidden
     }
 
     .st-a .st-i {
