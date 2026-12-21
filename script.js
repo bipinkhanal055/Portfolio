@@ -274,7 +274,7 @@
             C3.position.set(pt.x * .45 * k, p.x - pt.y * .14 * k, p.y); C3.rotation.set(-p.z * Math.PI / 180 + pt.y * .02 * k, -pt.x * .035 * k, 0); C3.updateMatrixWorld(true);
             if (X > .0005) {
               var a = scr(-AW / 2, AH, AZ + .001, W, H), b = scr(AW / 2, 0, AZ + .001, W, H), e = X < .5 ? 2 * X * X : 1 - Math.pow(-2 * X + 2, 2) / 2, f = wk.f,
-                l = a[0] * (1 - e), t = a[1] * (1 - e), w = (b[0] - a[0]) * (1 - e) + W * e, h = (b[1] - a[1]) * (1 - e) + H * e, u = 1 - e;
+              l = a[0] * (1 - e), t = a[1] * (1 - e), w = (b[0] - a[0]) * (1 - e) + W * e, h = (b[1] - a[1]) * (1 - e) + H * e, u = 1 - e;
               xe.style.visibility = 'visible'; xe.style.transform = 'translate(' + l + 'px,' + t + 'px)'; xe.style.width = w + 'px'; xe.style.height = h + 'px';
               xi.style.inset = (f[1] * u * 100) + '% ' + (f[2] * u * 100) + '% ' + (f[3] * u * 100) + '% ' + (f[0] * u * 100) + '%';
               if (wk.ui) { var ibw = w * (1 - (f[0] + f[2]) * u), ibh = h * (1 - (f[1] + f[3]) * u), kk = ibw / W; xp.style.transform = 'translate(0,' + ((ibh - kk * H) / 2) + 'px) scale(' + kk + ')' } else xp.style.transform = 'none';
